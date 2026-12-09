@@ -1,0 +1,3030 @@
+======================================================================
+T1 Normal: place order 50, search, fulfill, search
+Inputs: 6 50 Ali 101 2 10 50 7 10 50
+======================================================================
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 30000.00 | Waiting orders: 1
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   ID      Customer      Prod    Qty   Total     Status      
+  ----------------------------------------------------------
+  50      Ali           101     2     30000.00  Pending     
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Fulfilled order #50 for Ali. Remaining: 0
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   ID      Customer      Prod    Qty   Total     Status      
+  ----------------------------------------------------------
+  50      Ali           101     2     30000.00  Shipped     
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice: Goodbye!
+
+======================================================================
+T2 Empty system: every operation on an empty system
+Inputs: 7 13 14 16 10 11 15 8 9 12 17
+======================================================================
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Queue is empty. Nothing to fulfill.
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Nothing to undo - history is empty.
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   (Undo history is empty)
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Queue is empty.
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   No orders.
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   No orders.
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   No orders to sort.
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   No orders.
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   No orders.
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   No orders.
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Products in catalog : 4
+  Orders stored (BST) : 0 (empty)
+  Queue               : 0/10 | Empty: Yes | Full: No
+  Undo stack          : 0/100 | Empty: Yes | Full: No
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice: Goodbye!
+
+======================================================================
+T3 Invalid input
+Inputs: abc 99 6 0 6 -5 6 5 Ali 999 6 5 Ali 101 999 6 5 Ali 101 abc 0
+======================================================================
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Invalid input. Please enter a number.
+Choice:   Invalid choice, try again.
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Order ID must be positive.
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Order ID must be positive.
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Product not found.
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Not enough stock. Available: 10
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Invalid input. Please enter a number.
+  Quantity:   Quantity must be positive.
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice: Goodbye!
+
+======================================================================
+T4 Duplicate order ID
+Inputs: 6 7 Ali 102 1 6 7 Ali 102 1
+======================================================================
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 250.00 | Waiting orders: 1
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Duplicate order ID. Order rejected.
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Invalid input. Please enter a number.
+Choice:   Invalid choice, try again.
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Product ID:   ID must be positive.
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice: 
+======================================================================
+T5 BST: insertion, traversals, deletion (leaf 10, one child 15, two children 45, missing 999)
+Inputs: 6 45 A 102 1 6 15 B 102 1 6 79 C 102 1 6 10 D 102 1 6 20 E 102 1 6 55 F 102 1 6 90 G 102 1 11 1 11 2 11 3 8 10 12 10 11 1 8 15 12 15 11 2 8 45 12 45 11 2 12 999
+======================================================================
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 250.00 | Waiting orders: 1
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 250.00 | Waiting orders: 2
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 250.00 | Waiting orders: 3
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 250.00 | Waiting orders: 4
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 250.00 | Waiting orders: 5
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 250.00 | Waiting orders: 6
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 250.00 | Waiting orders: 7
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   1) In-order  2) Pre-order  3) Post-order
+  Choice:   ID      Customer      Prod    Qty   Total     Status      
+  ----------------------------------------------------------
+  10      D             102     1     250.00    Pending     
+  15      B             102     1     250.00    Pending     
+  20      E             102     1     250.00    Pending     
+  45      A             102     1     250.00    Pending     
+  55      F             102     1     250.00    Pending     
+  79      C             102     1     250.00    Pending     
+  90      G             102     1     250.00    Pending     
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   1) In-order  2) Pre-order  3) Post-order
+  Choice:   ID      Customer      Prod    Qty   Total     Status      
+  ----------------------------------------------------------
+  45      A             102     1     250.00    Pending     
+  15      B             102     1     250.00    Pending     
+  10      D             102     1     250.00    Pending     
+  20      E             102     1     250.00    Pending     
+  79      C             102     1     250.00    Pending     
+  55      F             102     1     250.00    Pending     
+  90      G             102     1     250.00    Pending     
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   1) In-order  2) Pre-order  3) Post-order
+  Choice:   ID      Customer      Prod    Qty   Total     Status      
+  ----------------------------------------------------------
+  10      D             102     1     250.00    Pending     
+  20      E             102     1     250.00    Pending     
+  15      B             102     1     250.00    Pending     
+  55      F             102     1     250.00    Pending     
+  90      G             102     1     250.00    Pending     
+  79      C             102     1     250.00    Pending     
+  45      A             102     1     250.00    Pending     
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID to cancel:   Order #10 cancelled and stock restored.
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID to remove from records:   Order record #10 removed.
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   1) In-order  2) Pre-order  3) Post-order
+  Choice:   ID      Customer      Prod    Qty   Total     Status      
+  ----------------------------------------------------------
+  15      B             102     1     250.00    Pending     
+  20      E             102     1     250.00    Pending     
+  45      A             102     1     250.00    Pending     
+  55      F             102     1     250.00    Pending     
+  79      C             102     1     250.00    Pending     
+  90      G             102     1     250.00    Pending     
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID to cancel:   Order #15 cancelled and stock restored.
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID to remove from records:   Order record #15 removed.
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   1) In-order  2) Pre-order  3) Post-order
+  Choice:   ID      Customer      Prod    Qty   Total     Status      
+  ----------------------------------------------------------
+  45      A             102     1     250.00    Pending     
+  20      E             102     1     250.00    Pending     
+  79      C             102     1     250.00    Pending     
+  55      F             102     1     250.00    Pending     
+  90      G             102     1     250.00    Pending     
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID to cancel:   Order #45 cancelled and stock restored.
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID to remove from records:   Order record #45 removed.
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   1) In-order  2) Pre-order  3) Post-order
+  Choice:   ID      Customer      Prod    Qty   Total     Status      
+  ----------------------------------------------------------
+  55      F             102     1     250.00    Pending     
+  20      E             102     1     250.00    Pending     
+  79      C             102     1     250.00    Pending     
+  90      G             102     1     250.00    Pending     
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID to remove from records:   Order not found.
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice: Goodbye!
+
+======================================================================
+T6 Sorting
+Inputs: 6 1 Zaki 101 1 6 2 Ali 102 2 6 3 Mona 104 1 15 1 1 15 1 2 15 2 1 15 2 2 15 3
+======================================================================
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 15000.00 | Waiting orders: 1
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 500.00 | Waiting orders: 2
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 1200.00 | Waiting orders: 3
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Sort by: 1) Total amount  2) Customer name
+  Choice:   Order: 1) Ascending  2) Descending
+  Choice:   ID      Customer      Prod    Qty   Total     Status      
+  ----------------------------------------------------------
+  2       Ali           102     2     500.00    Pending     
+  3       Mona          104     1     1200.00   Pending     
+  1       Zaki          101     1     15000.00  Pending     
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Sort by: 1) Total amount  2) Customer name
+  Choice:   Order: 1) Ascending  2) Descending
+  Choice:   ID      Customer      Prod    Qty   Total     Status      
+  ----------------------------------------------------------
+  1       Zaki          101     1     15000.00  Pending     
+  3       Mona          104     1     1200.00   Pending     
+  2       Ali           102     2     500.00    Pending     
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Sort by: 1) Total amount  2) Customer name
+  Choice:   Order: 1) Ascending  2) Descending
+  Choice:   ID      Customer      Prod    Qty   Total     Status      
+  ----------------------------------------------------------
+  2       Ali           102     2     500.00    Pending     
+  3       Mona          104     1     1200.00   Pending     
+  1       Zaki          101     1     15000.00  Pending     
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Sort by: 1) Total amount  2) Customer name
+  Choice:   Order: 1) Ascending  2) Descending
+  Choice:   ID      Customer      Prod    Qty   Total     Status      
+  ----------------------------------------------------------
+  1       Zaki          101     1     15000.00  Pending     
+  3       Mona          104     1     1200.00   Pending     
+  2       Ali           102     2     500.00    Pending     
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Sort by: 1) Total amount  2) Customer name
+  Choice:   Invalid choice.
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice: Goodbye!
+
+======================================================================
+T7 Undo
+Inputs: 6 1 Ali 101 1 9 1 2 8 1 6 2 Mona 102 1 7 14 13 13 13 13 13 13 14
+======================================================================
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 15000.00 | Waiting orders: 1
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   New quantity:   Quantity updated. New total = 30000.00
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID to cancel:   Order #1 cancelled and stock restored.
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 250.00 | Waiting orders: 1
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Fulfilled order #2 for Mona. Remaining: 0
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Last action: UPDATE_STATUS on order #2
+  Pos   OrderID   Action            Old         New         
+  ----------------------------------------------------------
+  TOP   2         UPDATE_STATUS     Pending     Shipped     
+  4     2         CREATE_ORDER      -           Pending     
+  3     1         CANCEL_ORDER      Pending     Cancelled   
+  2     1         UPDATE_QUANTITY   1           2           
+  1     1         CREATE_ORDER      -           Pending     
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   UNDO -> order #2 back to 'Pending' at the front of the queue.
+  Remaining actions: 4
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   UNDO -> order #2 removed (stock restored).
+  Remaining actions: 3
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   UNDO -> cancelled order #1 restored as 'Pending'.
+  Remaining actions: 2
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   UNDO -> quantity of order #1 back to 1.
+  Remaining actions: 1
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   UNDO -> order #1 removed (stock restored).
+  Remaining actions: 0
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Nothing to undo - history is empty.
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   (Undo history is empty)
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice: Goodbye!
+
+======================================================================
+T8 Single order state
+Inputs: 6 1 Ali 101 1 8 1 8 1 9 1 12 1 11
+======================================================================
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 15000.00 | Waiting orders: 1
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID to cancel:   Order #1 cancelled and stock restored.
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID to cancel:   Only pending orders can be cancelled. Status: Cancelled
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Only pending orders can be changed.
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID to remove from records:   Order record #1 removed.
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   No orders.
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice: Goodbye!
+
+======================================================================
+T9 Stock
+Inputs: 6 1 Ali 104 20 5 6 2 Bob 104 1 8 1 5
+======================================================================
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 24000.00 | Waiting orders: 1
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   ID    Name              Category      Price     Stock   
+  --------------------------------------------------------
+  101   Laptop            Electronics   15000.00  10      
+  102   Mouse             Accessories   250.00    50      
+  103   Keyboard          Accessories   600.00    30      
+  104   Headphones        Audio         1200.00   0       
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Not enough stock. Available: 0
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID to cancel:   Order #1 cancelled and stock restored.
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   ID    Name              Category      Price     Stock   
+  --------------------------------------------------------
+  101   Laptop            Electronics   15000.00  10      
+  102   Mouse             Accessories   250.00    50      
+  103   Keyboard          Accessories   600.00    30      
+  104   Headphones        Audio         1200.00   20      
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice: Goodbye!
+
+======================================================================
+T10 Queue full (11th order)
+Inputs: 6 1 A 102 1 6 2 A 102 1 6 3 A 102 1 6 4 A 102 1 6 5 A 102 1 6 6 A 102 1 6 7 A 102 1 6 8 A 102 1 6 9 A 102 1 6 10 A 102 1 6 11 A 102 1
+======================================================================
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 250.00 | Waiting orders: 1
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 250.00 | Waiting orders: 2
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 250.00 | Waiting orders: 3
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 250.00 | Waiting orders: 4
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 250.00 | Waiting orders: 5
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 250.00 | Waiting orders: 6
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 250.00 | Waiting orders: 7
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 250.00 | Waiting orders: 8
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 250.00 | Waiting orders: 9
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 250.00 | Waiting orders: 10
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Fulfillment queue is full (10). Fulfill an order first.
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   1) In-order  2) Pre-order  3) Post-order
+  Choice:   Invalid input. Please enter a number.
+  Choice:   Invalid choice.
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Product ID:   ID must be positive.
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice: 
+======================================================================
+T11 Stack full (100 actions, then place again, clear, place order 51)
+Inputs: 6 1 A 102 1 7 6 2 A 102 1 7 6 3 A 102 1 7 6 4 A 102 1 7 6 5 A 102 1 7 6 6 A 102 1 7 6 7 A 102 1 7 6 8 A 102 1 7 6 9 A 102 1 7 6 10 A 102 1 7 6 11 A 102 1 7 6 12 A 102 1 7 6 13 A 102 1 7 6 14 A 102 1 7 6 15 A 102 1 7 6 16 A 102 1 7 6 17 A 102 1 7 6 18 A 102 1 7 6 19 A 102 1 7 6 20 A 102 1 7 6 21 A 102 1 7 6 22 A 102 1 7 6 23 A 102 1 7 6 24 A 102 1 7 6 25 A 102 1 7 6 26 A 102 1 7 6 27 A 102 1 7 6 28 A 102 1 7 6 29 A 102 1 7 6 30 A 102 1 7 6 31 A 102 1 7 6 32 A 102 1 7 6 33 A 102 1 7 6 34 A 102 1 7 6 35 A 102 1 7 6 36 A 102 1 7 6 37 A 102 1 7 6 38 A 102 1 7 6 39 A 102 1 7 6 40 A 102 1 7 6 41 A 102 1 7 6 42 A 102 1 7 6 43 A 102 1 7 6 44 A 102 1 7 6 45 A 102 1 7 6 46 A 102 1 7 6 47 A 102 1 7 6 48 A 102 1 7 6 49 A 102 1 7 6 50 A 102 1 7 17 6 18 6 51 A 103 1
+======================================================================
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 250.00 | Waiting orders: 1
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Fulfilled order #1 for A. Remaining: 0
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 250.00 | Waiting orders: 1
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Fulfilled order #2 for A. Remaining: 0
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 250.00 | Waiting orders: 1
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Fulfilled order #3 for A. Remaining: 0
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 250.00 | Waiting orders: 1
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Fulfilled order #4 for A. Remaining: 0
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 250.00 | Waiting orders: 1
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Fulfilled order #5 for A. Remaining: 0
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 250.00 | Waiting orders: 1
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Fulfilled order #6 for A. Remaining: 0
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 250.00 | Waiting orders: 1
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Fulfilled order #7 for A. Remaining: 0
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 250.00 | Waiting orders: 1
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Fulfilled order #8 for A. Remaining: 0
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 250.00 | Waiting orders: 1
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Fulfilled order #9 for A. Remaining: 0
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 250.00 | Waiting orders: 1
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Fulfilled order #10 for A. Remaining: 0
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 250.00 | Waiting orders: 1
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Fulfilled order #11 for A. Remaining: 0
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 250.00 | Waiting orders: 1
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Fulfilled order #12 for A. Remaining: 0
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 250.00 | Waiting orders: 1
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Fulfilled order #13 for A. Remaining: 0
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 250.00 | Waiting orders: 1
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Fulfilled order #14 for A. Remaining: 0
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 250.00 | Waiting orders: 1
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Fulfilled order #15 for A. Remaining: 0
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 250.00 | Waiting orders: 1
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Fulfilled order #16 for A. Remaining: 0
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 250.00 | Waiting orders: 1
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Fulfilled order #17 for A. Remaining: 0
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 250.00 | Waiting orders: 1
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Fulfilled order #18 for A. Remaining: 0
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 250.00 | Waiting orders: 1
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Fulfilled order #19 for A. Remaining: 0
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 250.00 | Waiting orders: 1
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Fulfilled order #20 for A. Remaining: 0
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 250.00 | Waiting orders: 1
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Fulfilled order #21 for A. Remaining: 0
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 250.00 | Waiting orders: 1
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Fulfilled order #22 for A. Remaining: 0
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 250.00 | Waiting orders: 1
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Fulfilled order #23 for A. Remaining: 0
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 250.00 | Waiting orders: 1
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Fulfilled order #24 for A. Remaining: 0
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 250.00 | Waiting orders: 1
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Fulfilled order #25 for A. Remaining: 0
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 250.00 | Waiting orders: 1
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Fulfilled order #26 for A. Remaining: 0
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 250.00 | Waiting orders: 1
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Fulfilled order #27 for A. Remaining: 0
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 250.00 | Waiting orders: 1
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Fulfilled order #28 for A. Remaining: 0
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 250.00 | Waiting orders: 1
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Fulfilled order #29 for A. Remaining: 0
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 250.00 | Waiting orders: 1
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Fulfilled order #30 for A. Remaining: 0
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 250.00 | Waiting orders: 1
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Fulfilled order #31 for A. Remaining: 0
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 250.00 | Waiting orders: 1
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Fulfilled order #32 for A. Remaining: 0
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 250.00 | Waiting orders: 1
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Fulfilled order #33 for A. Remaining: 0
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 250.00 | Waiting orders: 1
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Fulfilled order #34 for A. Remaining: 0
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 250.00 | Waiting orders: 1
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Fulfilled order #35 for A. Remaining: 0
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 250.00 | Waiting orders: 1
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Fulfilled order #36 for A. Remaining: 0
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 250.00 | Waiting orders: 1
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Fulfilled order #37 for A. Remaining: 0
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 250.00 | Waiting orders: 1
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Fulfilled order #38 for A. Remaining: 0
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 250.00 | Waiting orders: 1
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Fulfilled order #39 for A. Remaining: 0
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 250.00 | Waiting orders: 1
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Fulfilled order #40 for A. Remaining: 0
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 250.00 | Waiting orders: 1
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Fulfilled order #41 for A. Remaining: 0
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 250.00 | Waiting orders: 1
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Fulfilled order #42 for A. Remaining: 0
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 250.00 | Waiting orders: 1
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Fulfilled order #43 for A. Remaining: 0
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 250.00 | Waiting orders: 1
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Fulfilled order #44 for A. Remaining: 0
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 250.00 | Waiting orders: 1
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Fulfilled order #45 for A. Remaining: 0
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 250.00 | Waiting orders: 1
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Fulfilled order #46 for A. Remaining: 0
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 250.00 | Waiting orders: 1
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Fulfilled order #47 for A. Remaining: 0
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 250.00 | Waiting orders: 1
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Fulfilled order #48 for A. Remaining: 0
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 250.00 | Waiting orders: 1
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Fulfilled order #49 for A. Remaining: 0
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 250.00 | Waiting orders: 1
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Fulfilled order #50 for A. Remaining: 0
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Products in catalog : 4
+  Orders stored (BST) : 50
+  Queue               : 0/10 | Empty: Yes | Full: No
+  Undo stack          : 100/100 | Empty: No | Full: Yes
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Undo history is full (100). Clear it first.
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Undo history cleared.
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 600.00 | Waiting orders: 1
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice: Goodbye!
+
+======================================================================
+T12 Integration
+Inputs: 6 1 Ali 101 1 9 1 2 7 17 13 5 16 17 13 5 16 17
+======================================================================
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   Customer name:   Product ID:   Quantity:   Order placed. Total = 15000.00 | Waiting orders: 1
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Order ID:   New quantity:   Quantity updated. New total = 30000.00
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Fulfilled order #1 for Ali. Remaining: 0
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Products in catalog : 4
+  Orders stored (BST) : 1
+  Queue               : 0/10 | Empty: Yes | Full: No
+  Undo stack          : 3/100 | Empty: No | Full: No
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   UNDO -> order #1 back to 'Pending' at the front of the queue.
+  Remaining actions: 2
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   ID    Name              Category      Price     Stock   
+  --------------------------------------------------------
+  101   Laptop            Electronics   15000.00  8       
+  102   Mouse             Accessories   250.00    50      
+  103   Keyboard          Accessories   600.00    30      
+  104   Headphones        Audio         1200.00   20      
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Next to fulfill: #1 | Last in line: #1
+  ID      Customer      Prod    Qty   Total     Status      
+  ----------------------------------------------------------
+  1       Ali           101     2     30000.00  Pending     
+  (front -> rear)
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Products in catalog : 4
+  Orders stored (BST) : 1
+  Queue               : 1/10 | Empty: No | Full: No
+  Undo stack          : 2/100 | Empty: No | Full: No
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   UNDO -> quantity of order #1 back to 1.
+  Remaining actions: 1
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   ID    Name              Category      Price     Stock   
+  --------------------------------------------------------
+  101   Laptop            Electronics   15000.00  9       
+  102   Mouse             Accessories   250.00    50      
+  103   Keyboard          Accessories   600.00    30      
+  104   Headphones        Audio         1200.00   20      
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Next to fulfill: #1 | Last in line: #1
+  ID      Customer      Prod    Qty   Total     Status      
+  ----------------------------------------------------------
+  1       Ali           101     1     15000.00  Pending     
+  (front -> rear)
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice:   Products in catalog : 4
+  Orders stored (BST) : 1
+  Queue               : 1/10 | Empty: No | Full: No
+  Undo stack          : 1/100 | Empty: No | Full: No
+
+========== Online Store Order Desk ==========
+ 1. Add product             10. Search order by ID
+ 2. Remove product          11. Display orders (traversals)
+ 3. Update product          12. Remove finished order record
+ 4. Search product          13. Undo last action
+ 5. Display catalog         14. Show undo history
+ 6. Place order             15. Sort orders
+ 7. Fulfill next order      16. View waiting queue
+ 8. Cancel order            17. System status
+ 9. Change order quantity   18. Clear undo history
+ 0. Exit
+Choice: Goodbye!
