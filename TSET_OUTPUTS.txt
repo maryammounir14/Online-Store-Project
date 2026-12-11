@@ -1,0 +1,511 @@
+=========================================
+      Welcome to the Online Store!
+=========================================
+Available products:
+[ID: 101] Laptop | Price: 15000 | Stock: 10
+[ID: 102] Phone | Price: 8000 | Stock: 15
+[ID: 103] Headset | Price: 500 | Stock: 30
+[ID: 104] Keyboard | Price: 350 | Stock: 20
+[ID: 105] Mouse | Price: 200 | Stock: 25
+
+Enter your choice: 
+--- Available Products ---
+[ID: 101] Laptop | Price: 15000 | Stock: 10
+[ID: 102] Phone | Price: 8000 | Stock: 15
+[ID: 103] Headset | Price: 500 | Stock: 30
+[ID: 104] Keyboard | Price: 350 | Stock: 20
+[ID: 105] Mouse | Price: 200 | Stock: 25
+Enter product ID or name to add (0 to cancel): Selected: Laptop (stock: 10)
+Quantity: Customer name (one word): Order placed. Your Order ID is #1001 | Waiting orders: 1
+
+Enter your choice: Order ID: Order #1001 | Customer: Ali | Product ID: 101 | Qty: 2 | Status: Pending
+
+Enter your choice: Fulfilled: Order #1001 | Customer: Ali | Product ID: 101 | Qty: 2 | Status: Shipped
+
+Enter your choice: Order ID: Order #1001 | Customer: Ali | Product ID: 101 | Qty: 2 | Status: Shipped
+
+Enter your choice: Exiting program...
+
+=========================================
+      Welcome to the Online Store!
+=========================================
+Available products:
+[ID: 101] Laptop | Price: 15000 | Stock: 10
+[ID: 102] Phone | Price: 8000 | Stock: 15
+[ID: 103] Headset | Price: 500 | Stock: 30
+[ID: 104] Keyboard | Price: 350 | Stock: 20
+[ID: 105] Mouse | Price: 200 | Stock: 25
+
+Enter your choice: No orders.
+
+Enter your choice: Queue is Empty (Underflow)
+
+Enter your choice: Queue is Empty
+
+Enter your choice: Size: 0 / 5 | Empty: Yes | Full: No
+
+Enter your choice: Size: 0 / 100 | Empty: Yes | Full: No
+
+Enter your choice: Stack Underflow! Nothing to undo.
+
+Enter your choice: Exiting program...
+
+=========================================
+      Welcome to the Online Store!
+=========================================
+Available products:
+[ID: 101] Laptop | Price: 15000 | Stock: 10
+[ID: 102] Phone | Price: 8000 | Stock: 15
+[ID: 103] Headset | Price: 500 | Stock: 30
+[ID: 104] Keyboard | Price: 350 | Stock: 20
+[ID: 105] Mouse | Price: 200 | Stock: 25
+
+Enter your choice: Product ID: ID must be a positive number.
+
+Enter your choice: 
+--- Available Products ---
+[ID: 101] Laptop | Price: 15000 | Stock: 10
+[ID: 102] Phone | Price: 8000 | Stock: 15
+[ID: 103] Headset | Price: 500 | Stock: 30
+[ID: 104] Keyboard | Price: 350 | Stock: 20
+[ID: 105] Mouse | Price: 200 | Stock: 25
+Enter product ID or name to add (0 to cancel): Product not found.
+
+Enter your choice: Exiting program...
+
+=========================================
+      Welcome to the Online Store!
+=========================================
+Available products:
+[ID: 101] Laptop | Price: 15000 | Stock: 10
+[ID: 102] Phone | Price: 8000 | Stock: 15
+[ID: 103] Headset | Price: 500 | Stock: 30
+[ID: 104] Keyboard | Price: 350 | Stock: 20
+[ID: 105] Mouse | Price: 200 | Stock: 25
+
+Enter your choice: Product ID: Duplicate ID. Product not added.
+
+Enter your choice: Exiting program...
+
+=========================================
+      Welcome to the Online Store!
+=========================================
+Available products:
+[ID: 101] Laptop | Price: 15000 | Stock: 10
+[ID: 102] Phone | Price: 8000 | Stock: 15
+[ID: 103] Headset | Price: 500 | Stock: 30
+[ID: 104] Keyboard | Price: 350 | Stock: 20
+[ID: 105] Mouse | Price: 200 | Stock: 25
+
+Enter your choice: 
+--- Available Products ---
+[ID: 101] Laptop | Price: 15000 | Stock: 10
+[ID: 102] Phone | Price: 8000 | Stock: 15
+[ID: 103] Headset | Price: 500 | Stock: 30
+[ID: 104] Keyboard | Price: 350 | Stock: 20
+[ID: 105] Mouse | Price: 200 | Stock: 25
+Enter product ID or name to add (0 to cancel): Selected: Laptop (stock: 10)
+Quantity: Customer name (one word): Order placed. Your Order ID is #1001 | Waiting orders: 1
+
+Enter your choice: 
+--- Available Products ---
+[ID: 101] Laptop | Price: 15000 | Stock: 9
+[ID: 102] Phone | Price: 8000 | Stock: 15
+[ID: 103] Headset | Price: 500 | Stock: 30
+[ID: 104] Keyboard | Price: 350 | Stock: 20
+[ID: 105] Mouse | Price: 200 | Stock: 25
+Enter product ID or name to add (0 to cancel): Selected: Phone (stock: 15)
+Quantity: Customer name (one word): Order placed. Your Order ID is #1002 | Waiting orders: 2
+
+Enter your choice: 
+--- Available Products ---
+[ID: 101] Laptop | Price: 15000 | Stock: 9
+[ID: 102] Phone | Price: 8000 | Stock: 14
+[ID: 103] Headset | Price: 500 | Stock: 30
+[ID: 104] Keyboard | Price: 350 | Stock: 20
+[ID: 105] Mouse | Price: 200 | Stock: 25
+Enter product ID or name to add (0 to cancel): Selected: Headset (stock: 30)
+Quantity: Customer name (one word): Order placed. Your Order ID is #1003 | Waiting orders: 3
+
+Enter your choice: Order #1001 | Customer: omar | Product ID: 101 | Qty: 1 | Status: Pending
+Order #1002 | Customer: saif | Product ID: 102 | Qty: 1 | Status: Pending
+Order #1003 | Customer: Ali | Product ID: 103 | Qty: 1 | Status: Pending
+
+Enter your choice: Order #1001 | Customer: omar | Product ID: 101 | Qty: 1 | Status: Pending
+Order #1002 | Customer: saif | Product ID: 102 | Qty: 1 | Status: Pending
+Order #1003 | Customer: Ali | Product ID: 103 | Qty: 1 | Status: Pending
+
+Enter your choice: Order #1003 | Customer: Ali | Product ID: 103 | Qty: 1 | Status: Pending
+Order #1002 | Customer: saif | Product ID: 102 | Qty: 1 | Status: Pending
+Order #1001 | Customer: omar | Product ID: 101 | Qty: 1 | Status: Pending
+
+Enter your choice: Exiting program...
+
+=========================================
+      Welcome to the Online Store!
+=========================================
+Available products:
+[ID: 101] Laptop | Price: 15000 | Stock: 10
+[ID: 102] Phone | Price: 8000 | Stock: 15
+[ID: 103] Headset | Price: 500 | Stock: 30
+[ID: 104] Keyboard | Price: 350 | Stock: 20
+[ID: 105] Mouse | Price: 200 | Stock: 25
+
+Enter your choice: Enter product ID or name: [ID: 103] Headset | Price: 500 | Stock: 30
+
+Enter your choice: Product ID: Name (one word): Price: Stock: Product added.
+
+Enter your choice: [ID: 101] Laptop | Price: 15000 | Stock: 10
+[ID: 102] Phone | Price: 8000 | Stock: 15
+[ID: 103] Headset | Price: 500 | Stock: 30
+[ID: 104] Keyboard | Price: 350 | Stock: 20
+[ID: 105] Mouse | Price: 200 | Stock: 25
+[ID: 106] camera | Price: 100 | Stock: 5
+
+Enter your choice: Product ID to delete: Product deleted.
+
+Enter your choice: [ID: 101] Laptop | Price: 15000 | Stock: 10
+[ID: 102] Phone | Price: 8000 | Stock: 15
+[ID: 103] Headset | Price: 500 | Stock: 30
+[ID: 104] Keyboard | Price: 350 | Stock: 20
+[ID: 105] Mouse | Price: 200 | Stock: 25
+
+Enter your choice: Exiting program...
+
+=========================================
+      Welcome to the Online Store!
+=========================================
+Available products:
+[ID: 101] Laptop | Price: 15000 | Stock: 10
+[ID: 102] Phone | Price: 8000 | Stock: 15
+[ID: 103] Headset | Price: 500 | Stock: 30
+[ID: 104] Keyboard | Price: 350 | Stock: 20
+[ID: 105] Mouse | Price: 200 | Stock: 25
+
+Enter your choice: 
+--- Available Products ---
+[ID: 101] Laptop | Price: 15000 | Stock: 10
+[ID: 102] Phone | Price: 8000 | Stock: 15
+[ID: 103] Headset | Price: 500 | Stock: 30
+[ID: 104] Keyboard | Price: 350 | Stock: 20
+[ID: 105] Mouse | Price: 200 | Stock: 25
+Enter product ID or name to add (0 to cancel): Selected: Laptop (stock: 10)
+Quantity: Customer name (one word): Order placed. Your Order ID is #1001 | Waiting orders: 1
+
+Enter your choice: 
+--- Available Products ---
+[ID: 101] Laptop | Price: 15000 | Stock: 9
+[ID: 102] Phone | Price: 8000 | Stock: 15
+[ID: 103] Headset | Price: 500 | Stock: 30
+[ID: 104] Keyboard | Price: 350 | Stock: 20
+[ID: 105] Mouse | Price: 200 | Stock: 25
+Enter product ID or name to add (0 to cancel): Selected: Laptop (stock: 9)
+Quantity: Customer name (one word): Order placed. Your Order ID is #1002 | Waiting orders: 2
+
+Enter your choice: 
+--- Available Products ---
+[ID: 101] Laptop | Price: 15000 | Stock: 8
+[ID: 102] Phone | Price: 8000 | Stock: 15
+[ID: 103] Headset | Price: 500 | Stock: 30
+[ID: 104] Keyboard | Price: 350 | Stock: 20
+[ID: 105] Mouse | Price: 200 | Stock: 25
+Enter product ID or name to add (0 to cancel): Selected: Laptop (stock: 8)
+Quantity: Customer name (one word): Order placed. Your Order ID is #1003 | Waiting orders: 3
+
+Enter your choice: 
+--- Available Products ---
+[ID: 101] Laptop | Price: 15000 | Stock: 7
+[ID: 102] Phone | Price: 8000 | Stock: 15
+[ID: 103] Headset | Price: 500 | Stock: 30
+[ID: 104] Keyboard | Price: 350 | Stock: 20
+[ID: 105] Mouse | Price: 200 | Stock: 25
+Enter product ID or name to add (0 to cancel): Selected: Laptop (stock: 7)
+Quantity: Customer name (one word): Order placed. Your Order ID is #1004 | Waiting orders: 4
+
+Enter your choice: 
+--- Available Products ---
+[ID: 101] Laptop | Price: 15000 | Stock: 6
+[ID: 102] Phone | Price: 8000 | Stock: 15
+[ID: 103] Headset | Price: 500 | Stock: 30
+[ID: 104] Keyboard | Price: 350 | Stock: 20
+[ID: 105] Mouse | Price: 200 | Stock: 25
+Enter product ID or name to add (0 to cancel): Selected: Laptop (stock: 6)
+Quantity: Customer name (one word): Order placed. Your Order ID is #1005 | Waiting orders: 5
+
+Enter your choice: Stack elements (top to bottom):
+CREATE_ORDER - order #1005
+CREATE_ORDER - order #1004
+CREATE_ORDER - order #1003
+CREATE_ORDER - order #1002
+CREATE_ORDER - order #1001
+
+Enter your choice: Size: 5 / 100 | Empty: No | Full: No
+Top: CREATE_ORDER - order #1005
+
+Enter your choice: Undo: order #1005 removed.
+
+Enter your choice: Fulfilled: Order #1001 | Customer: c0 | Product ID: 101 | Qty: 1 | Status: Shipped
+
+Enter your choice: Undo: order #1001 is Pending again (front of the queue).
+
+Enter your choice: Exiting program...
+
+=========================================
+      Welcome to the Online Store!
+=========================================
+Available products:
+[ID: 101] Laptop | Price: 15000 | Stock: 10
+[ID: 102] Phone | Price: 8000 | Stock: 15
+[ID: 103] Headset | Price: 500 | Stock: 30
+[ID: 104] Keyboard | Price: 350 | Stock: 20
+[ID: 105] Mouse | Price: 200 | Stock: 25
+
+Enter your choice: 
+--- Available Products ---
+[ID: 101] Laptop | Price: 15000 | Stock: 10
+[ID: 102] Phone | Price: 8000 | Stock: 15
+[ID: 103] Headset | Price: 500 | Stock: 30
+[ID: 104] Keyboard | Price: 350 | Stock: 20
+[ID: 105] Mouse | Price: 200 | Stock: 25
+Enter product ID or name to add (0 to cancel): Selected: Laptop (stock: 10)
+Quantity: Customer name (one word): Order placed. Your Order ID is #1001 | Waiting orders: 1
+
+Enter your choice: 
+--- Available Products ---
+[ID: 101] Laptop | Price: 15000 | Stock: 9
+[ID: 102] Phone | Price: 8000 | Stock: 15
+[ID: 103] Headset | Price: 500 | Stock: 30
+[ID: 104] Keyboard | Price: 350 | Stock: 20
+[ID: 105] Mouse | Price: 200 | Stock: 25
+Enter product ID or name to add (0 to cancel): Selected: Phone (stock: 15)
+Quantity: Customer name (one word): Order placed. Your Order ID is #1002 | Waiting orders: 2
+
+Enter your choice: 
+--- Available Products ---
+[ID: 101] Laptop | Price: 15000 | Stock: 9
+[ID: 102] Phone | Price: 8000 | Stock: 14
+[ID: 103] Headset | Price: 500 | Stock: 30
+[ID: 104] Keyboard | Price: 350 | Stock: 20
+[ID: 105] Mouse | Price: 200 | Stock: 25
+Enter product ID or name to add (0 to cancel): Selected: Headset (stock: 30)
+Quantity: Customer name (one word): Order placed. Your Order ID is #1003 | Waiting orders: 3
+
+Enter your choice: Fulfilled: Order #1001 | Customer: omar | Product ID: 101 | Qty: 1 | Status: Shipped
+
+Enter your choice: Exiting program...
+
+=========================================
+      Welcome to the Online Store!
+=========================================
+Available products:
+[ID: 101] Laptop | Price: 15000 | Stock: 10
+[ID: 102] Phone | Price: 8000 | Stock: 15
+[ID: 103] Headset | Price: 500 | Stock: 30
+[ID: 104] Keyboard | Price: 350 | Stock: 20
+[ID: 105] Mouse | Price: 200 | Stock: 25
+
+Enter your choice: Exiting program...
+
+=========================================
+      Welcome to the Online Store!
+=========================================
+Available products:
+[ID: 101] Laptop | Price: 15000 | Stock: 10
+[ID: 102] Phone | Price: 8000 | Stock: 15
+[ID: 103] Headset | Price: 500 | Stock: 30
+[ID: 104] Keyboard | Price: 350 | Stock: 20
+[ID: 105] Mouse | Price: 200 | Stock: 25
+
+Enter your choice: 
+--- Available Products ---
+[ID: 101] Laptop | Price: 15000 | Stock: 10
+[ID: 102] Phone | Price: 8000 | Stock: 15
+[ID: 103] Headset | Price: 500 | Stock: 30
+[ID: 104] Keyboard | Price: 350 | Stock: 20
+[ID: 105] Mouse | Price: 200 | Stock: 25
+Enter product ID or name to add (0 to cancel): Selected: Laptop (stock: 10)
+Quantity: Invalid quantity (stock available: 10).
+
+Enter your choice: 
+--- Available Products ---
+[ID: 101] Laptop | Price: 15000 | Stock: 10
+[ID: 102] Phone | Price: 8000 | Stock: 15
+[ID: 103] Headset | Price: 500 | Stock: 30
+[ID: 104] Keyboard | Price: 350 | Stock: 20
+[ID: 105] Mouse | Price: 200 | Stock: 25
+Enter product ID or name to add (0 to cancel): Selected: Laptop (stock: 10)
+Quantity: Customer name (one word): Order placed. Your Order ID is #1001 | Waiting orders: 1
+
+Enter your choice: [ID: 101] Laptop | Price: 15000 | Stock: 8
+[ID: 102] Phone | Price: 8000 | Stock: 15
+[ID: 103] Headset | Price: 500 | Stock: 30
+[ID: 104] Keyboard | Price: 350 | Stock: 20
+[ID: 105] Mouse | Price: 200 | Stock: 25
+
+Enter your choice: Exiting program...
+
+Enter product ID or name to add (0 to cancel): Selected: Pen (stock: 51)
+Quantity: Customer name (one word): Order placed. Your Order ID is #1050 | Waiting orders: 1
+
+Enter your choice: Fulfilled: Order #1050 | Customer: Ali | Product ID: 200 | Qty: 1 | Status: Shipped
+
+Enter your choice: Size: 100 / 100 | Empty: No | Full: Yes
+Top: UPDATE_STATUS - order #1050
+
+Enter your choice: Stack Overflow! Undo history is full.
+
+Enter your choice: Size: 100 / 100 | Empty: No | Full: Yes
+Top: UPDATE_STATUS - order #1050
+
+Enter your choice: Exiting program...
+
+=========================================
+      Welcome to the Online Store!
+=========================================
+Available products:
+[ID: 101] Laptop | Price: 15000 | Stock: 10
+[ID: 102] Phone | Price: 8000 | Stock: 15
+[ID: 103] Headset | Price: 500 | Stock: 30
+[ID: 104] Keyboard | Price: 350 | Stock: 20
+[ID: 105] Mouse | Price: 200 | Stock: 25
+
+Enter your choice: [ID: 101] Laptop | Price: 15000 | Stock: 10
+[ID: 102] Phone | Price: 8000 | Stock: 15
+[ID: 103] Headset | Price: 500 | Stock: 30
+[ID: 104] Keyboard | Price: 350 | Stock: 20
+[ID: 105] Mouse | Price: 200 | Stock: 25
+
+Enter your choice: 
+--- Available Products ---
+[ID: 101] Laptop | Price: 15000 | Stock: 10
+[ID: 102] Phone | Price: 8000 | Stock: 15
+[ID: 103] Headset | Price: 500 | Stock: 30
+[ID: 104] Keyboard | Price: 350 | Stock: 20
+[ID: 105] Mouse | Price: 200 | Stock: 25
+Enter product ID or name to add (0 to cancel): Selected: Laptop (stock: 10)
+Quantity: Customer name (one word): Order placed. Your Order ID is #1001 | Waiting orders: 1
+
+Enter your choice: [ID: 101] Laptop | Price: 15000 | Stock: 8
+[ID: 102] Phone | Price: 8000 | Stock: 15
+[ID: 103] Headset | Price: 500 | Stock: 30
+[ID: 104] Keyboard | Price: 350 | Stock: 20
+[ID: 105] Mouse | Price: 200 | Stock: 25
+
+Enter your choice: Size: 1 / 5 | Empty: No | Full: No
+Front (peek): order #1001 | Rear (getRear): order #1001
+
+Enter your choice: Size: 1 / 100 | Empty: No | Full: No
+Top: CREATE_ORDER - order #1001
+
+Enter your choice: Fulfilled: Order #1001 | Customer: Ali | Product ID: 101 | Qty: 2 | Status: Shipped
+
+Enter your choice: Order ID: Order #1001 | Customer: Ali | Product ID: 101 | Qty: 2 | Status: Shipped
+
+Enter your choice: Size: 0 / 5 | Empty: Yes | Full: No
+
+Enter your choice: Size: 2 / 100 | Empty: No | Full: No
+Top: UPDATE_STATUS - order #1001
+
+Enter your choice: Undo: order #1001 is Pending again (front of the queue).
+
+Enter your choice: Order ID: Order #1001 | Customer: Ali | Product ID: 101 | Qty: 2 | Status: Pending
+
+Enter your choice: Size: 1 / 5 | Empty: No | Full: No
+Front (peek): order #1001 | Rear (getRear): order #1001
+
+Enter your choice: Undo: order #1001 removed.
+
+Enter your choice: [ID: 101] Laptop | Price: 15000 | Stock: 10
+[ID: 102] Phone | Price: 8000 | Stock: 15
+[ID: 103] Headset | Price: 500 | Stock: 30
+[ID: 104] Keyboard | Price: 350 | Stock: 20
+[ID: 105] Mouse | Price: 200 | Stock: 25
+
+Enter your choice: Order ID: Order not found.
+
+Enter your choice: Size: 0 / 5 | Empty: Yes | Full: No
+
+Enter your choice: Size: 0 / 100 | Empty: Yes | Full: No
+
+Enter your choice: Exiting program...
+
+=========================================
+      Welcome to the Online Store!
+=========================================
+Available products:
+[ID: 101] Laptop | Price: 15000 | Stock: 10
+[ID: 102] Phone | Price: 8000 | Stock: 15
+[ID: 103] Headset | Price: 500 | Stock: 30
+[ID: 104] Keyboard | Price: 350 | Stock: 20
+[ID: 105] Mouse | Price: 200 | Stock: 25
+
+Enter your choice: 
+--- Available Products ---
+[ID: 101] Laptop | Price: 15000 | Stock: 10
+[ID: 102] Phone | Price: 8000 | Stock: 15
+[ID: 103] Headset | Price: 500 | Stock: 30
+[ID: 104] Keyboard | Price: 350 | Stock: 20
+[ID: 105] Mouse | Price: 200 | Stock: 25
+Enter product ID or name to add (0 to cancel): Selected: Laptop (stock: 10)
+Quantity: Customer name (one word): Order placed. Your Order ID is #1001 | Waiting orders: 1
+
+Enter your choice: 
+--- Available Products ---
+[ID: 101] Laptop | Price: 15000 | Stock: 9
+[ID: 102] Phone | Price: 8000 | Stock: 15
+[ID: 103] Headset | Price: 500 | Stock: 30
+[ID: 104] Keyboard | Price: 350 | Stock: 20
+[ID: 105] Mouse | Price: 200 | Stock: 25
+Enter product ID or name to add (0 to cancel): Selected: Laptop (stock: 9)
+Quantity: Customer name (one word): Order placed. Your Order ID is #1002 | Waiting orders: 2
+
+Enter your choice: 
+--- Available Products ---
+[ID: 101] Laptop | Price: 15000 | Stock: 8
+[ID: 102] Phone | Price: 8000 | Stock: 15
+[ID: 103] Headset | Price: 500 | Stock: 30
+[ID: 104] Keyboard | Price: 350 | Stock: 20
+[ID: 105] Mouse | Price: 200 | Stock: 25
+Enter product ID or name to add (0 to cancel): Selected: Laptop (stock: 8)
+Quantity: Customer name (one word): Order placed. Your Order ID is #1003 | Waiting orders: 3
+
+Enter your choice: 
+--- Available Products ---
+[ID: 101] Laptop | Price: 15000 | Stock: 7
+[ID: 102] Phone | Price: 8000 | Stock: 15
+[ID: 103] Headset | Price: 500 | Stock: 30
+[ID: 104] Keyboard | Price: 350 | Stock: 20
+[ID: 105] Mouse | Price: 200 | Stock: 25
+Enter product ID or name to add (0 to cancel): Selected: Laptop (stock: 7)
+Quantity: Customer name (one word): Order placed. Your Order ID is #1004 | Waiting orders: 4
+
+Enter your choice: 
+--- Available Products ---
+[ID: 101] Laptop | Price: 15000 | Stock: 6
+[ID: 102] Phone | Price: 8000 | Stock: 15
+[ID: 103] Headset | Price: 500 | Stock: 30
+[ID: 104] Keyboard | Price: 350 | Stock: 20
+[ID: 105] Mouse | Price: 200 | Stock: 25
+Enter product ID or name to add (0 to cancel): Selected: Laptop (stock: 6)
+Quantity: Customer name (one word): Order placed. Your Order ID is #1005 | Waiting orders: 5
+
+Enter your choice: Size: 5 / 5 | Empty: No | Full: Yes
+Front (peek): order #1001 | Rear (getRear): order #1005
+
+Enter your choice: Queue is Full (Overflow)
+
+Enter your choice: Exiting program...
+
+=========================================
+      Welcome to the Online Store!
+=========================================
+Available products:
+[ID: 101] Laptop | Price: 15000 | Stock: 10
+[ID: 102] Phone | Price: 8000 | Stock: 15
+[ID: 103] Headset | Price: 500 | Stock: 30
+[ID: 104] Keyboard | Price: 350 | Stock: 20
+[ID: 105] Mouse | Price: 200 | Stock: 25
+
+Enter your choice: Invalid input. Enter a number: Invalid Choice
+
+Enter your choice: Exiting program...
